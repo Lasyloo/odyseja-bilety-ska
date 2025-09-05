@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontrola Biletów</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/bwip-js/dist/bwip-js-min.js"></script>
+</head>
+<body>
+    <h1>Kontrola Biletów</h1>
+    <div class="controls">
+        <button id="startScanner">Uruchom skaner</button>
+        <button id="stopScanner" disabled>Zatrzymaj skaner</button>
+        <button id="resetScanner" class="reset">Resetuj</button>
+        <p id="message"></p>
+    </div>
+    <div class="progress">
+        <p>Zeskanowano: <span id="scannedCount">0</span> / 500</p>
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+    </div>
+    <video id="video" class="hidden" autoplay></video>
+    <div id="codes" class="grid"></div>
+    <script src="app.js"></script>
+</body>
+</html>
